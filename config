@@ -17,7 +17,7 @@ exec --no-startup-id greenclip daemon
 exec --no-startup-id dunst
 exec --no-startup-id gnome-keyring-daemon --start --components=secrets
 exec --no-startup-id xss-lock --transfer-sleep-lock -- ~/.config/i3/lock.sh --nofork
-exec --no-startup-id xset s 600 5
+exec --no-startup-id xset s 10800 5
 exec_always --no-startup-id feh --bg-fill ~/Pictures/Wallpapers/pine-watt-2Hzmz15wGik-unsplash.png
 exec_always --no-startup-id ~/.config/polybar/launch.sh
 exec_always --no-startup-id picom --config ~/.config/picom/picom.conf -b
