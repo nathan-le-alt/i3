@@ -7,7 +7,7 @@ set $term alacritty
 set $browser firefox
 set $files ranger
 
-font pango:SF Mono Nerd Font:style=Medium 10.5
+font pango:Inter:style=Medium 11
 
 # --- [ AUTOSTART ] --- Launch system daemons, applets, compositors, and wall resolution on boot
 exec --no-startup-id dex --autostart --environment i3
