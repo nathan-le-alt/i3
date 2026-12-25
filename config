@@ -16,7 +16,7 @@ exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
 exec --no-startup-id greenclip daemon
 exec --no-startup-id dunst
 exec --no-startup-id gnome-keyring-daemon --start --components=secrets
-exec --no-startup-id xss-lock --transfer-sleep-lock -- ~/.config/i3/lock.sh --nofork
+exec --no-startup-id xss-lock --transfer-sleep-lock -- ~/.config/i3/lock.sh
 exec --no-startup-id xset s 10800 5
 exec_always --no-startup-id feh --bg-fill ~/Pictures/Wallpapers/pine-watt-2Hzmz15wGik-unsplash.png
 exec_always --no-startup-id ~/.config/polybar/launch.sh
@@ -42,7 +42,7 @@ bindsym $mod+Shift+f exec --no-startup-id $term -e ranger
 bindsym $mod+v exec --no-startup-id rofi -modi "clipboard:greenclip print" -show clipboard -run-command '{cmd}'
 
 # --- [ LOCK SCREEN ] --- Trigger immediate screen locking session
-bindsym $mod+Shift+x exec --no-startup-id i3lock
+bindsym $mod+Shift+x exec --no-startup-id ~/.config/i3/lock.sh
 
 # --- [ ROFI MENU VARIANTS ] --- Application launcher and command execution runners
 bindsym $mod+d exec --no-startup-id "rofi -show combi -combi-modes drun,run -modes combi -display-combi Apps"
